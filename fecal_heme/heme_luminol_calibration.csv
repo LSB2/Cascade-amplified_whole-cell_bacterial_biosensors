@@ -1,0 +1,9 @@
+plate_row,hemin_nM,rlu_col10,rlu_col11,rlu_col12,note
+A,1000,74848,93662,114141,included
+B,500,39241,43818,55687,included
+C,250,22003,23347,23072,included
+D,125,15851,16040,16983,included
+E,62.5,,12702,13376,col 10 well excluded as a pipetting artifact
+F,31.25,11953,11742,12168,included
+G,15.625,11041,9608,9982,included
+H,0,11632,8700,11698,blank (healthy 1:100 matrix pool)

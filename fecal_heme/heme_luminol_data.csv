@@ -1,0 +1,11 @@
+sample_id,group,cohort,stool_mass_mg,rep1_rlu,rep2_rlu,rep3_rlu
+D1,DSS,later,58.5,94452,82870,75996
+D2,DSS,later,29.6,64978,69986,71615
+D3,DSS,later,28.7,149091,216730,220025
+D4,DSS,earlier,36.7,39961,45896,35705
+D5,DSS,earlier,10.6,812116,776192,709978
+H1,Healthy,later,25.8,10851,9609,9656
+H2,Healthy,later,15.9,23247,24304,17768
+H3,Healthy,later,13.0,15446,14106,21632
+H4,Healthy,earlier,26.6,19822,28767,18439
+H5,Healthy,earlier,16.0,45977,25413,17456
